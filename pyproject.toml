@@ -1,0 +1,26 @@
+[project]
+name = "email-web-app"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Nickolai Boronin",email = "nickolayb11@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13,<4.0"
+dependencies = [
+    "fastapi (>=0.128.8,<0.129.0)",
+    "pydantic-settings (>=2.12.0,<3.0.0)",
+    "loguru (>=0.7.3,<0.8.0)",
+    "aiosmtplib (>=5.1.0,<6.0.0)",
+    "markdown (>=3.10.2,<4.0.0)",
+    "uvicorn[standard] (>=0.34.0,<0.35.0)",
+    "python-multipart (>=0.0.20,<0.1.0)",
+    "pydantic[email] (>=2.10.6,<3.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "email_web_app", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
